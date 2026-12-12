@@ -1,0 +1,43 @@
+{
+  "project_info": {
+    "project_number": "1003123085374",
+    "project_id": "compose-firebase-codelab-9e645",
+    "storage_bucket": "compose-firebase-codelab-9e645.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003123085374:android:makeitso1234567890",
+        "android_client_info": {
+          "package_name": "com.example.makeitso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForComposeFirebaseCodelab"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "plugins_state": {
+            "explicit_access_state": "NO_ACTIVITY"
+          }
+        },
+        "analytics_service": {
+          "status": 1
+        },
+        "cloud_messaging_service": {
+          "status": 2
+        },
+        "app_measurement_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
